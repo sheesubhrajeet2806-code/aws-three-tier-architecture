@@ -1,0 +1,24 @@
+# AWS credentials and configuration
+.aws/
+
+# Private keys and certificates
+*.pem
+*.key
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Terraform files
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Log and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
